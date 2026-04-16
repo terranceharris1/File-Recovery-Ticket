@@ -36,5 +36,9 @@ Issue escalated appropriately for recovery. Data recovery process initiated to r
 
 ## 📸 Screenshots
 
-![Ticket](assets/ticket.png)
+![Ticket](file-ticket.PNG)
+![Ticket](file-chat.PNG)
+![Ticket](file-sync.PNG)
+![Ticket](file-rest0re.PNG)
+![Ticket](file-resolution.PNG)
 
